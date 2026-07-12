@@ -1,51 +1,165 @@
-# Welcome to your Expo app 👋
+# 📱 SubsBase
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+SubsBase is a modern subscription management mobile application built with **React Native** and **Expo**. It helps users organize, monitor, and manage all their digital subscriptions in one place through a clean and intuitive interface.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- 📋 View all active subscriptions
+- 💳 Display subscription plans and pricing
+- 📅 Track billing cycles
+- 🔍 Subscription details page
+- ❤️ Favorite subscriptions
+- 🎨 Modern and responsive UI
+- ⚡ Built with Expo Router
+- 🧩 Component-based architecture
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📸 Preview
 
-In the output, you'll find options to open the app in a
+| Home | Subscription Details |
+|------|----------------------|
+| Coming Soon | Coming Soon |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠 Tech Stack
 
-## Get a fresh project
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- Tamagui
+- Expo Vector Icons
+- React Native Safe Area Context
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
+## 📂 Project Structure
+
+```
+SubsBase
+│
+├── app/
+│   ├── (tabs)/
+│   ├── subscriptions/
+│   └── _layout.tsx
+│
+├── assets/
+│   ├── fonts/
+│   ├── icons/
+│   └── images/
+│
+├── components/
+│   ├── Home/
+│   ├── Subscription/
+│   └── Shared/
+│
+├── constants/
+│   ├── data.ts
+│   ├── icons.ts
+│   └── theme.ts
+│
+├── lib/
+│
+└── package.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+Clone this repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/yourusername/subsbase.git
+```
 
-## Join the community
+Go to the project folder
 
-Join our community of developers creating universal apps.
+```bash
+cd subsbase
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-# My Project
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npx expo start
+```
+
+Run on Android
+
+```bash
+npx expo run:android
+```
+
+Run on iOS
+
+```bash
+npx expo run:ios
+```
+
+---
+
+## 🎨 UI Design
+
+The application follows a clean minimal design focused on improving user experience.
+
+Main screens include:
+
+- Home
+- All Subscriptions
+- Subscription Details
+- Favorites
+- Profile
+
+---
+
+## 📱 Current Features
+
+- Subscription cards
+- Billing information
+- Monthly pricing display
+- Responsive layout
+- Bottom navigation
+- Custom fonts
+- Theme management
+
+---
+
+## 📌 Future Improvements
+
+- Authentication
+- Cloud synchronization
+- Push notifications
+- Payment reminders
+- Subscription analytics
+- Expense dashboard
+- Dark mode
+- Search and filter
+- Monthly spending charts
+
+---
+
+## 👨‍💻 Developer
+
+**Ibrahim Faris Mahardika**
+
+Computer Science Student  
+Universitas Negeri Jakarta
+
+GitHub: https://github.com/ifmdk636
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
