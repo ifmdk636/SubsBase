@@ -22,13 +22,14 @@ export default function Index() {
   if (!fontsLoaded) return null;
 
   return (
-    <SafeAreaView style={{ flex: 1 }}>
-      <YStack backgroundColor={theme.colors.background}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: theme.colors.background }}>
+      {/* Tambahkan f={1} (flex: 1) agar YStack memenuhi seluruh layar */}
+      <YStack f={1}>
         <ScrollView
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{
             padding: 20,
-            paddingBottom: 120,
+            paddingBottom: 120, // Sudah bagus untuk memberi space di bawah (misal tertutup Tab Bar)
           }}
         >
           {/* Header */}

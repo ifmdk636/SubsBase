@@ -105,3 +105,42 @@ export const HOME_SUBSCRIPTIONS: Subscription[] = [
     color: "#237b4f",
   },
 ];
+
+export const HISTORY_SUBSCRIPTIONS: HistorySubscription[] = [
+  {
+    id: "claude-pro",
+    currency: "USD",
+    price: 9.84,
+    name: "Claude Pro",
+    icon: icons.claude,
+    date: "June 25, 12:00",
+    background: "#9dff00",
+  },
+  {
+    id: "canva-pro",
+    currency: "USD",
+    price: 9.84,
+    name: "Canva Pro",
+    icon: icons.canva,
+    date: "June 25, 12:00",
+    background: "#ecb9ec",
+  },
+  {
+    id: "claude-pro",
+    currency: "USD",
+    price: 9.84,
+    name: "Claude Pro",
+    icon: icons.claude,
+    date: "June 25, 12:00",
+    background: "#9dff00",
+  },
+  {
+    id: "canva-pro",
+    currency: "USD",
+    price: 9.84,
+    name: "Canva Pro",
+    icon: icons.canva,
+    date: "June 25, 12:00",
+    background: "#ecb9ec",
+  },
+];
