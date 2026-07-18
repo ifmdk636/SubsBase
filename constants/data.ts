@@ -1,7 +1,7 @@
 import { icons } from "./icons";
 
 export const tabs: AppTab[] = [
-  { name: "index", title: "Home", icon: icons.home },
+  { name: "home", title: "Home", icon: icons.home },
   { name: "subscriptions", title: "Subscriptions", icon: icons.wallet },
   { name: "activity", title: "activity", icon: icons.activity },
   { name: "settings", title: "Settings", icon: icons.settings },

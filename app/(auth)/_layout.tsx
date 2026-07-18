@@ -1,12 +1,13 @@
-import { Stack } from 'expo-router'
+import { UserProvider } from "@/contexts/UserContexts";
+import { Stack } from "expo-router";
 
 export default function Layout() {
   return (
-    <Stack >
-      {/* Mengatur header untuk halaman utama */}
-      <Stack.Screen name="index" options={{ title: 'Home' }} />
-      {/* Menyembunyikan header untuk halaman login */}
-      <Stack.Screen name="login" options={{ headerShown: false }} />
-    </Stack>
-  )
+    <UserProvider>
+      <Stack>
+        {/* <Stack.Screen name="Register" options={{ headerShown: false }} /> */}
+        <Stack.Screen name="Login" options={{ headerShown: false }} />
+      </Stack>
+    </UserProvider>
+  );
 }

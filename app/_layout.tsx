@@ -1,3 +1,4 @@
+import { UserProvider } from "@/contexts/UserContexts";
 import config from "@/tamagui.config";
 import { useFonts } from "expo-font";
 import { SplashScreen, Stack } from "expo-router";
@@ -23,10 +24,13 @@ export default function Layout() {
   if (!fontsLoaded) return null;
 
   return (
-    <TamaguiProvider config={config} defaultTheme="light">
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      </Stack>
-    </TamaguiProvider>
+    <UserProvider>
+      <TamaguiProvider config={config} defaultTheme="light">
+        <Stack>
+          <Stack.Screen name="(auth)" options={{ headerShown: false }} />
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        </Stack>
+      </TamaguiProvider>
+    </UserProvider>
   );
 }
